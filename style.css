@@ -1,0 +1,33 @@
+body {
+  background-color: saddlebrown;
+  text-align: center;
+  text-decoration: underline;
+  
+}
+header {
+  text-align: center;
+  font-size: large;
+  font-style: italic;
+  padding: 0%;
+}
+#tabs-bottom {
+  position: fixed;
+  bottom: 0px;
+  left: 0;
+  z-index: 500;
+  width: 25%;
+  height: 20px;
+  background-color: dimgray;
+  text-align: left;
+}
+#tabs-top {
+   display: flex; 
+  justify-content: left;
+  align-items: center; 
+  position: fixed;
+  top: 0px;
+  left: 0;
+  z-index: 1000;
+  width: 200%;
+  height: 70px;
+}
